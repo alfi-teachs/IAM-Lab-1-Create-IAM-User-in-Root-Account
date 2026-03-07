@@ -19,6 +19,7 @@ Select Access type (Console access or Programmatic access).
 Click Next.
 # Step 8:
 Attach Permissions (Policy or Group).
+iam full acess 
 # step 9
 click next → Review.
 # Step 10: 
