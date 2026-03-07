@@ -3,6 +3,15 @@ https://www.youtube.com/watch?v=f47aqr6aSrY
 
 how to create user in AWS CLOUD
 
-Root account → Login
- IAM → Users → Create user → Enter user name → Select access type → Attach permissions (Policy / Group) → Review → Create user
-Save login credentials / Access key
+# Step 1: Login to Amazon Web Services using the Root Account.
+# Step 2: In the search bar, open AWS Identity and Access Management (IAM).
+# Step 3: Click Users from the left navigation panel.
+Step 4: Click Create user.
+Step 5: Enter the User name.
+Step 6: Select Access type (Console access or Programmatic access).
+Step 7: Click Next.
+Step 8: Attach Permissions (Policy or Group).
+Step 9: Click Next → Review.
+Step 10: Click Create user.
+Step 11: Download the CSV file or copy the login credentials / access key.
+Step 12: Send the login details to the user.
