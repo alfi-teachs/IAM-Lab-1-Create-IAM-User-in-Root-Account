@@ -1,5 +1,5 @@
 # IAM-Lab-1-Create-IAM-User-in-Root-Account
-https://www.youtube.com/watch?v=f47aqr6aSrY
+https://www.youtube.com/watch?v=tbOhvijHt2E&t=27s
 
 how to create user in AWS CLOUD
 
