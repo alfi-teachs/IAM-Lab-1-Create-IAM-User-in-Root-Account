@@ -3,28 +3,87 @@ https://www.youtube.com/watch?v=f47aqr6aSrY
 
 how to create user in AWS CLOUD
 
-# Step1  
-Login to Amazon Web Services using the Root Account.
-# Step 2 
-In the search bar, open AWS Identity and Access Management (IAM).
-# Step 3 
-Click Users from the left navigation panel.
-# Step 4 
-Click Create user.
-# Step 5 
-Enter the User name.
-# Step 6
-Select Access type (Console access or Programmatic access).
-# Step 7:
-Click Next.
-# Step 8:
-Attach Permissions (Policy or Group).
-iam full acess 
-# step 9
-click next → Review.
-# Step 10: 
-Click Create user.
-# Step 11: 
-Download the CSV file or copy the login credentials / access key.
-# Step 12: 
-Send the login details to the user.
+Create IAM User with Console Access (Auto Password)
+
+Log in to your AWS account
+Open: https://console.aws.amazon.com/
+
+Go to IAM (Identity and Access Management)
+Search “IAM” in the top search bar and open it.
+
+In left panel → click Users
+
+Click Create user
+
+# Step 1: User Details
+
+Enter User name (example: test-user)
+
+Select:
+✅ Provide user access to the AWS Management Console
+
+Choose:
+✅ Auto-generated password
+
+Tick:
+✅ User must create a new password at next sign-in
+
+
+# Step 2: Review & Create
+
+Check all details
+
+Click Create user
+
+# Step 3: Download Credentials
+
+After user is created:
+
+Click:
+✅ Download .csv file
+
+This file contains:
+
+Username
+
+Console login URL
+
+Temporary password
+
+⚠️ Important: This is the only time you can download it.
+
+Login with New User (Incognito Window)
+
+Now test the login:
+
+Open Incognito / Private window
+
+Paste the Console sign-in URL from CSV
+
+Enter:
+
+Username
+
+Password (from CSV)
+
+Force Password Change (First Login)
+
+AWS will automatically ask:
+
+Enter Current password (from CSV)
+
+Enter New password
+
+Confirm new password
+
+👉 Click Change password
+
+# Final Result
+
+Now:
+
+User is successfully created
+
+Password is reset
+
+User can log in normally.
